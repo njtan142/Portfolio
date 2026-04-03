@@ -29,33 +29,57 @@ import '../styles/global.css';
 
 			<section id="about" class="mb-16">
 				<h2 class="text-3xl font-semibold mb-6">About</h2>
-				<p class="text-xl text-gray-300 leading-relaxed">
-					I design and implement resilient, data-driven systems that bridge the gap between complex enterprise workflows and advanced technical execution.
+				<p class="text-xl text-gray-300 leading-relaxed mb-6">
+					I design and implement resilient, data-driven systems that bridge the gap between complex enterprise workflows and advanced technical execution. Currently focused on building high-performance tooling with Rust, Python, and LLM integrations.
 				</p>
+				<div class="flex flex-wrap gap-2">
+					{['Rust', 'Tauri', 'Python', 'FreeCAD', 'PostgreSQL', 'LLMs', 'Vector Databases', 'Astro', 'Tailwind'].map(tech => (
+						<span class="bg-blue-900/50 text-blue-200 px-3 py-1 rounded-full text-sm font-medium border border-blue-700/50">{tech}</span>
+					))}
+				</div>
+			</section>
+
+			<section id="experience" class="mb-16">
+				<h2 class="text-3xl font-semibold mb-6">Experience</h2>
+				<div class="space-y-8">
+					<div class="border-l-2 border-gray-700 pl-6">
+						<h3 class="text-xl font-bold">Education</h3>
+						<p class="text-gray-300 mt-2">Bachelor of Science in Information Technology (BSIT) - University of Cebu</p>
+					</div>
+					<div class="border-l-2 border-gray-700 pl-6">
+						<h3 class="text-xl font-bold">Software Engineer Intern</h3>
+						<p class="text-gray-400">SmartSourcing | Current</p>
+						<p class="text-gray-300 mt-2">Developing and maintaining enterprise inventory systems and integrating advanced AI tools to streamline workflows.</p>
+					</div>
+				</div>
 			</section>
 
 			<section id="projects" class="mb-16">
-				<h2 class="text-3xl font-semibold mb-6">Projects</h2>
-				<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-					<div class="bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition">
-						<h3 class="text-xl font-bold mb-2">InvenTree</h3>
-						<p class="text-gray-400 text-sm">Re-architecting cross-departmental inventory platforms for real-time process adaptability.</p>
+				<h2 class="text-3xl font-semibold mb-6">Featured Projects</h2>
+				<div class="grid grid-cols-1 gap-8">
+					<div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-gray-500 transition">
+						<h3 class="text-2xl font-bold mb-3">InvenTree</h3>
+						<p class="text-gray-300 mb-4">Re-architecting cross-departmental inventory platforms for real-time process adaptability.</p>
+						<ul class="text-sm text-gray-400 space-y-1 list-disc list-inside">
+							<li>Optimized database schemas for high-concurrency inventory tracking</li>
+							<li>Automated cross-departmental workflow triggers</li>
+						</ul>
 					</div>
-					<div class="bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition">
-						<h3 class="text-xl font-bold mb-2">Intellichain</h3>
-						<p class="text-gray-400 text-sm">Decentralized IP preservation using blockchain and vector databases.</p>
+					<div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-gray-500 transition">
+						<h3 class="text-2xl font-bold mb-3">FreeCAD-LLM</h3>
+						<p class="text-gray-300 mb-4">Integrating LLMs into FreeCAD for natural language CAD command execution.</p>
+						<ul class="text-sm text-gray-400 space-y-1 list-disc list-inside">
+							<li>Implemented a custom Python command interface for LLM parsing</li>
+							<li>Reduced command execution time by automating repetitive drafting tasks</li>
+						</ul>
 					</div>
-					<div class="bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition">
-						<h3 class="text-xl font-bold mb-2">FreeCAD-LLM</h3>
-						<p class="text-gray-400 text-sm">Integrating Large Language Models into FreeCAD for natural language CAD command execution.</p>
-					</div>
-					<div class="bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition">
-						<h3 class="text-xl font-bold mb-2">Thesis Copilot</h3>
-						<p class="text-gray-400 text-sm">An AI-powered research assistant helping students structure and analyze academic theses.</p>
-					</div>
-					<div class="bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition">
-						<h3 class="text-xl font-bold mb-2">Ledgy</h3>
-						<p class="text-gray-400 text-sm">A lightweight, high-performance financial tracker built with Tauri and Rust.</p>
+					<div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-gray-500 transition">
+						<h3 class="text-2xl font-bold mb-3">Ledgy</h3>
+						<p class="text-gray-300 mb-4">A lightweight, high-performance financial tracker built with Tauri and Rust.</p>
+						<ul class="text-sm text-gray-400 space-y-1 list-disc list-inside">
+							<li>Leveraged Rust/Tauri for a secure, cross-platform native experience</li>
+							<li>Designed a low-latency local data store for sensitive financial records</li>
+						</ul>
 					</div>
 				</div>
 			</section>
