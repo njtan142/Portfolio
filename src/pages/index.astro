@@ -1,0 +1,68 @@
+---
+import '../styles/global.css';
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<title>Niño James A. Tan | Full-stack Systems Engineer & Architect</title>
+	</head>
+	<body class="bg-gray-900 text-gray-100 min-h-screen">
+		<nav class="border-b border-gray-800">
+			<div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+				<a href="/" class="text-xl font-bold">NJAT</a>
+				<ul class="flex space-x-6 text-sm text-gray-400">
+					<li><a href="#about" class="hover:text-white">About</a></li>
+					<li><a href="#projects" class="hover:text-white">Projects</a></li>
+					<li><a href="mailto:ninojamestan@email.com" class="hover:text-white">Contact</a></li>
+				</ul>
+			</div>
+		</nav>
+
+		<main class="max-w-4xl mx-auto p-6">
+			<header class="py-16">
+				<h1 class="text-5xl font-extrabold mb-4">Niño James A. Tan</h1>
+				<p class="text-2xl text-gray-400">Full-stack Systems Engineer & Architect</p>
+			</header>
+
+			<section id="about" class="mb-16">
+				<h2 class="text-3xl font-semibold mb-6">About</h2>
+				<p class="text-xl text-gray-300 leading-relaxed">
+					I design and implement resilient, data-driven systems that bridge the gap between complex enterprise workflows and advanced technical execution.
+				</p>
+			</section>
+
+			<section id="projects" class="mb-16">
+				<h2 class="text-3xl font-semibold mb-6">Projects</h2>
+				<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+					<div class="bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition">
+						<h3 class="text-xl font-bold mb-2">InvenTree</h3>
+						<p class="text-gray-400 text-sm">Re-architecting cross-departmental inventory platforms for real-time process adaptability.</p>
+					</div>
+					<div class="bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition">
+						<h3 class="text-xl font-bold mb-2">Intellichain</h3>
+						<p class="text-gray-400 text-sm">Decentralized IP preservation using blockchain and vector databases.</p>
+					</div>
+					<div class="bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition">
+						<h3 class="text-xl font-bold mb-2">FreeCAD-LLM</h3>
+						<p class="text-gray-400 text-sm">Integrating Large Language Models into FreeCAD for natural language CAD command execution.</p>
+					</div>
+					<div class="bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition">
+						<h3 class="text-xl font-bold mb-2">Thesis Copilot</h3>
+						<p class="text-gray-400 text-sm">An AI-powered research assistant helping students structure and analyze academic theses.</p>
+					</div>
+					<div class="bg-gray-800 p-6 rounded-xl hover:bg-gray-700 transition">
+						<h3 class="text-xl font-bold mb-2">Ledgy</h3>
+						<p class="text-gray-400 text-sm">A lightweight, high-performance financial tracker built with Tauri and Rust.</p>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="border-t border-gray-800 py-8 text-center text-gray-500 text-sm">
+			<p>&copy; {new Date().getFullYear()} Niño James A. Tan. Built with Astro & Tailwind.</p>
+		</footer>
+	</body>
+</html>

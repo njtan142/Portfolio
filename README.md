@@ -1,25 +1,43 @@
-# Niño James A. Tan
-## Full-stack Systems Engineer & Architect
+# Astro Starter Kit: Minimal
 
-I design and implement resilient, data-driven systems that bridge the gap between complex enterprise workflows and advanced technical execution. 
+```sh
+npm create astro@latest -- --template minimal
+```
 
-### About
-I’m a Full-stack Systems Engineer & Architect passionate about solving high-friction problems. My work spans the full stack: from re-architecting cross-departmental inventory platforms at SmartSourcing to enable real-time adaptability, to integrating LLMs into specialized CAD software. I’m currently architecting decentralized IP preservation platforms that combine blockchain immutability with vector database-powered similarity analysis.
+> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
 
-### Featured Projects
+## 🚀 Project Structure
 
-- **InvenTree (Enterprise System):** Re-architecting cross-departmental inventory platforms to enable real-time process adaptability using a schema-driven, decoupled architecture.
-- **Intellichain (Web3/AI):** Decentralized IP preservation platform combining blockchain immutability with vector database-powered similarity analysis.
-- **FreeCAD-LLM (AI Integration):** Integrating LLMs into specialized CAD software to streamline complex R&D and design workflows.
-- **Thesis Copilot (AI/Product):** Conversational AI tool for thesis brainstorming and proposal generation with codebase context.
-- **Ledgy (Desktop Tooling):** High-performance tracker built with Rust/Tauri for developer productivity.
+Inside of your Astro project, you'll see the following folders and files:
 
-### Technical Stack
-*   **Languages:** Rust, TypeScript, Python
-*   **Systems/Backend:** n8n, MongoDB, PostgreSQL, Vector Databases (e.g., Pinecone/Milvus), Blockchain (Solana)
-*   **Frontend/Desktop:** Tauri, TanStack, React
-*   **AI/LLM:** OpenAI/Anthropic APIs, LangChain, Vector Embeddings
+```text
+/
+├── public/
+├── src/
+│   └── pages/
+│       └── index.astro
+└── package.json
+```
 
-### Contact
-*   [LinkedIn](https://www.linkedin.com/in/njtan142/)
-*   [GitHub](https://github.com/njtan142)
+Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+
+There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+
+Any static assets, like images, can be placed in the `public/` directory.
+
+## 🧞 Commands
+
+All commands are run from the root of the project, from a terminal:
+
+| Command                   | Action                                           |
+| :------------------------ | :----------------------------------------------- |
+| `npm install`             | Installs dependencies                            |
+| `npm run dev`             | Starts local dev server at `localhost:4321`      |
+| `npm run build`           | Build your production site to `./dist/`          |
+| `npm run preview`         | Preview your build locally, before deploying     |
+| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
+| `npm run astro -- --help` | Get help using the Astro CLI                     |
+
+## 👀 Want to learn more?
+
+Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
