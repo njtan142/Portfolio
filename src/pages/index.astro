@@ -9,32 +9,32 @@ import '../styles/global.css';
 		<meta name="viewport" content="width=device-width" />
 		<title>Niño James A. Tan | Full-stack Systems Engineer & Architect</title>
 	</head>
-	<body class="bg-gray-950 text-gray-100 min-h-screen">
-		<nav class="border-b border-gray-800 bg-gray-900/50 backdrop-blur-sm sticky top-0 z-10">
+	<body class="bg-slate-50 text-slate-900 min-h-screen">
+		<nav class="border-b border-slate-200 bg-white/80 backdrop-blur-sm sticky top-0 z-10">
 			<div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
-				<a href="/" class="text-xl font-bold bg-gradient-to-r from-blue-400 to-cyan-300 bg-clip-text text-transparent">NJAT</a>
-				<ul class="flex space-x-6 text-sm text-gray-400">
-					<li><a href="#about" class="hover:text-white transition">About</a></li>
-					<li><a href="#projects" class="hover:text-white transition">Projects</a></li>
-					<li><a href="https://github.com/njtan142" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">GitHub</a></li>
-					<li><a href="https://www.linkedin.com/in/njtan142" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">LinkedIn</a></li>
-					<li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+				<a href="/" class="text-xl font-bold bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">NJAT</a>
+				<ul class="flex space-x-6 text-sm text-slate-600">
+					<li><a href="#about" class="hover:text-blue-600 transition">About</a></li>
+					<li><a href="#projects" class="hover:text-blue-600 transition">Projects</a></li>
+					<li><a href="https://github.com/njtan142" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 transition">GitHub</a></li>
+					<li><a href="https://www.linkedin.com/in/njtan142" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 transition">LinkedIn</a></li>
+					<li><a href="#contact" class="hover:text-blue-600 transition">Contact</a></li>
 				</ul>
 			</div>
 		</nav>
 
 		<main class="max-w-4xl mx-auto p-6">
 			<header class="py-24 text-center">
-				<div class="w-32 h-32 mx-auto bg-gray-800 rounded-full border-4 border-gray-700 shadow-xl mb-8 flex items-center justify-center overflow-hidden">
+				<div class="w-32 h-32 mx-auto bg-white rounded-full border-4 border-slate-200 shadow-xl mb-8 flex items-center justify-center overflow-hidden">
 					<img src="https://avatars.githubusercontent.com/u/65164902?v=4" alt="Niño James A. Tan profile" class="w-full h-full object-cover" />
 				</div>
-				<h1 class="text-6xl font-extrabold mb-6 tracking-tight bg-gradient-to-r from-white via-gray-200 to-gray-500 bg-clip-text text-transparent">Niño James A. Tan</h1>
-				<p class="text-2xl text-gray-400 max-w-2xl mx-auto">Full-stack Systems Engineer & Architect focused on resilient data-driven systems.</p>
+				<h1 class="text-6xl font-bold mb-6 tracking-tight bg-gradient-to-r from-slate-900 via-slate-700 to-slate-500 bg-clip-text text-transparent">Niño James A. Tan</h1>
+				<p class="text-2xl text-slate-500 max-w-2xl mx-auto">Full-stack Systems Engineer & Architect focused on resilient data-driven systems.</p>
 			</header>
 
 			<section id="about" class="mb-16">
 				<h2 class="text-3xl font-semibold mb-6">About</h2>
-				<p class="text-xl text-gray-300 leading-relaxed mb-6">
+				<p class="text-xl text-slate-700 leading-relaxed mb-6">
 					I design and implement resilient, data-driven systems that bridge the gap between complex enterprise workflows and advanced technical execution. Currently focused on building high-performance tooling with Rust, Python, and LLM integrations.
 				</p>
 			</section>
@@ -42,8 +42,8 @@ import '../styles/global.css';
 			<section id="skills" class="mb-16">
 				<h2 class="text-3xl font-semibold mb-6">Skills & Technologies</h2>
 				<div class="flex flex-wrap gap-3">
-					{['Rust', 'Python', 'TypeScript', 'Tauri', 'Astro', 'Tailwind CSS', 'PostgreSQL', 'FreeCAD', 'LLMs', 'Vector Databases', 'Git', 'Linux'].map(tech => (
-						<span class="bg-gray-800 text-gray-200 px-4 py-2 rounded-lg text-sm font-semibold border border-gray-700 shadow-sm hover:border-blue-500 hover:text-blue-400 transition-colors cursor-default">{tech}</span>
+					{['Rust', 'Python', 'TypeScript', 'Tauri', 'Astro', 'Tailwind CSS', 'PostgreSQL', 'FreeCAD', 'LLMs', 'Vector Databases', 'Git', 'Linux', 'Microsoft Ecosystem'].map(tech => (
+						<span class="bg-white text-slate-700 px-4 py-2 rounded-lg text-sm font-semibold border border-slate-200 shadow-sm hover:border-blue-500 hover:text-blue-600 transition-colors cursor-default">{tech}</span>
 					))}
 				</div>
 			</section>
@@ -51,14 +51,36 @@ import '../styles/global.css';
 			<section id="experience" class="mb-16">
 				<h2 class="text-3xl font-semibold mb-6">Experience</h2>
 				<div class="space-y-8">
-					<div class="border-l-2 border-gray-700 pl-6">
-						<h3 class="text-xl font-bold">Education</h3>
-						<p class="text-gray-300 mt-2">Bachelor of Science in Information Technology (BSIT) - University of Cebu</p>
+					<div class="border-l-2 border-slate-300 pl-6">
+						<div class="flex justify-between items-baseline mb-1">
+							<h3 class="text-xl font-bold">Software Engineer Intern</h3>
+							<span class="text-sm font-medium text-slate-500">Jan 2026 - Apr 2026</span>
+						</div>
+						<p class="text-blue-600 font-medium">SmartSourcing</p>
+						<p class="text-slate-600 mt-2">Developed and maintained enterprise inventory systems and integrated advanced AI tools to streamline workflows.</p>
+						<ul class="text-sm text-slate-600 space-y-1 list-disc list-inside mt-3">
+							<li>Utilized the Microsoft Ecosystem (.NET, C#, Azure) to build robust, enterprise-grade solutions.</li>
+							<li>Streamlined internal processes and automated manual workflows through AI integrations.</li>
+						</ul>
+						<div class="mt-3 flex gap-2 flex-wrap">
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">Microsoft Ecosystem</span>
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">C#</span>
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">.NET</span>
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">Azure</span>
+						</div>
 					</div>
-					<div class="border-l-2 border-gray-700 pl-6">
-						<h3 class="text-xl font-bold">Software Engineer Intern</h3>
-						<p class="text-gray-400">SmartSourcing | Current</p>
-						<p class="text-gray-300 mt-2">Developing and maintaining enterprise inventory systems and integrating advanced AI tools to streamline workflows.</p>
+				</div>
+			</section>
+
+			<section id="education" class="mb-16">
+				<h2 class="text-3xl font-semibold mb-6">Education</h2>
+				<div class="space-y-8">
+					<div class="border-l-2 border-slate-300 pl-6">
+						<div class="flex justify-between items-baseline mb-1">
+							<h3 class="text-xl font-bold">University of Cebu</h3>
+							<span class="text-sm font-medium text-slate-500">2022 - 2026</span>
+						</div>
+						<p class="text-slate-700 font-medium">Bachelor of Science in Information Technology (BSIT)</p>
 					</div>
 				</div>
 			</section>
@@ -66,37 +88,90 @@ import '../styles/global.css';
 			<section id="projects" class="mb-16">
 				<h2 class="text-3xl font-semibold mb-6">Featured Projects</h2>
 				<div class="grid grid-cols-1 gap-8">
-					<div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-gray-500 transition">
-						<h3 class="text-2xl font-bold mb-3">FreeCAD-LLM Fork</h3>
-						<p class="text-gray-300 mb-4">Integrating LLMs directly into FreeCAD for natural language CAD command execution. This project bridges the gap between conversational AI and parametric 3D modeling, enabling users to generate and manipulate geometry through natural language prompts.</p>
-						<ul class="text-sm text-gray-400 space-y-1 list-disc list-inside">
-							<li>Implemented a custom Python command interface to translate LLM outputs into native FreeCAD API calls</li>
-							<li>Reduced drafting time by automating repetitive modeling tasks and parameter adjustments</li>
+					<div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm hover:border-slate-400 transition">
+						<div class="flex justify-between items-start mb-3">
+							<h3 class="text-2xl font-bold">FreeCAD-LLM Fork</h3>
+							<a href="https://github.com/njtan142/FreeCAD" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-800 text-sm font-medium flex items-center gap-1">
+								View Repository <span aria-hidden="true">&rarr;</span>
+							</a>
+						</div>
+						<p class="text-slate-600 mb-4">Integrating LLMs directly into FreeCAD for natural language CAD command execution. This project bridges the gap between conversational AI and parametric 3D modeling, enabling users to generate and manipulate geometry through natural language prompts.</p>
+						<ul class="text-sm text-slate-600 space-y-1 list-disc list-inside mb-4">
+							<li>Implemented a custom Python command interface to translate LLM outputs into native FreeCAD API calls.</li>
+							<li>Reduced drafting time by automating repetitive modeling tasks and parameter adjustments.</li>
 						</ul>
+						<div class="flex gap-2 flex-wrap">
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">Python</span>
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">FreeCAD API</span>
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">LLMs</span>
+						</div>
 					</div>
-					<div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-gray-500 transition">
-						<h3 class="text-2xl font-bold mb-3">Ledgy</h3>
-						<p class="text-gray-300 mb-4">A lightweight, privacy-first personal financial tracker built with Tauri and Rust. Designed to replace cloud-dependent solutions by keeping sensitive financial records localized and secure.</p>
-						<ul class="text-sm text-gray-400 space-y-1 list-disc list-inside">
-							<li>Engineered a highly optimized Rust backend for zero-latency data processing</li>
-							<li>Developed a fast, cross-platform native experience using Tauri and modern web technologies</li>
+
+					<div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm hover:border-slate-400 transition">
+						<div class="flex justify-between items-start mb-3">
+							<h3 class="text-2xl font-bold">Ledgy</h3>
+							<a href="https://github.com/njtan142/Ledgy" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-800 text-sm font-medium flex items-center gap-1">
+								View Repository <span aria-hidden="true">&rarr;</span>
+							</a>
+						</div>
+						<p class="text-slate-600 mb-4">A lightweight, privacy-first personal financial tracker built with Tauri and Rust. Designed to replace cloud-dependent solutions by keeping sensitive financial records localized and secure.</p>
+						<ul class="text-sm text-slate-600 space-y-1 list-disc list-inside mb-4">
+							<li>Engineered a highly optimized Rust backend for zero-latency data processing.</li>
+							<li>Developed a fast, cross-platform native experience using Tauri and modern web technologies.</li>
 						</ul>
+						<div class="flex gap-2 flex-wrap">
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">Rust</span>
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">Tauri</span>
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">TypeScript</span>
+						</div>
+					</div>
+
+					<div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm hover:border-slate-400 transition">
+						<div class="flex justify-between items-start mb-3">
+							<h3 class="text-2xl font-bold">Inventree</h3>
+							<a href="https://github.com/njtan142/InventreeContainer" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-800 text-sm font-medium flex items-center gap-1">
+								View Repository <span aria-hidden="true">&rarr;</span>
+							</a>
+						</div>
+						<p class="text-slate-600 mb-4">A comprehensive inventory management system designed for enterprise operational efficiency and seamless tracking of goods and internal assets.</p>
+						<div class="flex gap-2 flex-wrap">
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">Inventory Management</span>
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">Enterprise Tools</span>
+						</div>
+					</div>
+
+					<div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm hover:border-slate-400 transition">
+						<div class="flex justify-between items-start mb-3">
+							<h3 class="text-2xl font-bold">Hardware Thesis Project</h3>
+							<a href="https://github.com/njtan142/goniometer-web-app" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-800 text-sm font-medium flex items-center gap-1">
+								View Repository <span aria-hidden="true">&rarr;</span>
+							</a>
+						</div>
+						<p class="text-slate-600 mb-4">Development of an Electro-Goniometer with a self-hosted application to capture motion and multi-joint measurements. Designed physical testing rigs and integrated hardware-software data pipelines.</p>
+						<ul class="text-sm text-slate-600 space-y-1 list-disc list-inside mb-4">
+							<li>Collaborated in a 3-person team, specifically focusing on the testing rig architecture.</li>
+							<li>Engineered the self-hosted data logging application to interface directly with custom electronics.</li>
+						</ul>
+						<div class="flex gap-2 flex-wrap">
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">Hardware Integration</span>
+							<span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded border border-slate-200">Data Pipeline</span>
+						</div>
 					</div>
 				</div>
 			</section>
 
-			<section id="contact" class="mb-16 text-center bg-gray-900 rounded-2xl p-10 border border-gray-800">
+			<section id="contact" class="mb-8 text-center bg-white rounded-2xl p-10 border border-slate-200 shadow-sm">
 				<h2 class="text-3xl font-semibold mb-4">Let's Work Together</h2>
-				<p class="text-lg text-gray-400 mb-8 max-w-xl mx-auto">
+				<p class="text-lg text-slate-600 mb-8 max-w-xl mx-auto">
 					I'm currently a Software Engineer Intern at SmartSourcing, but I'm always open to discussing new projects, ideas, or opportunities in systems engineering and LLM integrations.
 				</p>
-				<a href="mailto:ninojamestan@email.com" class="inline-block bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-lg shadow-blue-900/20">
+				<a href="mailto:njtan142@gmail.com" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-lg shadow-blue-600/20">
 					Get In Touch
 				</a>
 			</section>
 		</main>
 
-		<footer class="border-t border-gray-800 py-8 text-center text-gray-500 text-sm">
+		<footer class="border-t border-slate-200 py-8 text-center text-slate-500 text-sm">
 			<p>&copy; {new Date().getFullYear()} Niño James A. Tan. Built with Astro & Tailwind.</p>
 		</footer>
 	</body>
