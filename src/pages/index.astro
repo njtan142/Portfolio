@@ -16,13 +16,18 @@ import '../styles/global.css';
 				<ul class="flex space-x-6 text-sm text-gray-400">
 					<li><a href="#about" class="hover:text-white transition">About</a></li>
 					<li><a href="#projects" class="hover:text-white transition">Projects</a></li>
-					<li><a href="mailto:ninojamestan@email.com" class="hover:text-white transition">Contact</a></li>
+					<li><a href="https://github.com/njtan142" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">GitHub</a></li>
+					<li><a href="https://www.linkedin.com/in/njtan142" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">LinkedIn</a></li>
+					<li><a href="#contact" class="hover:text-white transition">Contact</a></li>
 				</ul>
 			</div>
 		</nav>
 
 		<main class="max-w-4xl mx-auto p-6">
 			<header class="py-24 text-center">
+				<div class="w-32 h-32 mx-auto bg-gray-800 rounded-full border-4 border-gray-700 shadow-xl mb-8 flex items-center justify-center overflow-hidden">
+					<svg class="w-16 h-16 text-gray-500" fill="currentColor" viewBox="0 0 24 24"><path d="M24 20.993V24H0v-2.996A14.977 14.977 0 0112.004 15c4.904 0 9.26 2.354 11.996 5.993zM16.002 8.999a4 4 0 11-8 0 4 4 0 018 0z" /></svg>
+				</div>
 				<h1 class="text-6xl font-extrabold mb-6 tracking-tight bg-gradient-to-r from-white via-gray-200 to-gray-500 bg-clip-text text-transparent">Niño James A. Tan</h1>
 				<p class="text-2xl text-gray-400 max-w-2xl mx-auto">Full-stack Systems Engineer & Architect focused on resilient data-driven systems.</p>
 			</header>
@@ -32,9 +37,13 @@ import '../styles/global.css';
 				<p class="text-xl text-gray-300 leading-relaxed mb-6">
 					I design and implement resilient, data-driven systems that bridge the gap between complex enterprise workflows and advanced technical execution. Currently focused on building high-performance tooling with Rust, Python, and LLM integrations.
 				</p>
-				<div class="flex flex-wrap gap-2">
-					{['Rust', 'Tauri', 'Python', 'FreeCAD', 'PostgreSQL', 'LLMs', 'Vector Databases', 'Astro', 'Tailwind'].map(tech => (
-						<span class="bg-blue-900/50 text-blue-200 px-3 py-1 rounded-full text-sm font-medium border border-blue-700/50">{tech}</span>
+			</section>
+
+			<section id="skills" class="mb-16">
+				<h2 class="text-3xl font-semibold mb-6">Skills & Technologies</h2>
+				<div class="flex flex-wrap gap-3">
+					{['Rust', 'Python', 'TypeScript', 'Tauri', 'Astro', 'Tailwind CSS', 'PostgreSQL', 'FreeCAD', 'LLMs', 'Vector Databases', 'Git', 'Linux'].map(tech => (
+						<span class="bg-gray-800 text-gray-200 px-4 py-2 rounded-lg text-sm font-semibold border border-gray-700 shadow-sm hover:border-blue-500 hover:text-blue-400 transition-colors cursor-default">{tech}</span>
 					))}
 				</div>
 			</section>
@@ -58,22 +67,32 @@ import '../styles/global.css';
 				<h2 class="text-3xl font-semibold mb-6">Featured Projects</h2>
 				<div class="grid grid-cols-1 gap-8">
 					<div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-gray-500 transition">
-						<h3 class="text-2xl font-bold mb-3">FreeCAD-LLM</h3>
-						<p class="text-gray-300 mb-4">Integrating LLMs into FreeCAD for natural language CAD command execution.</p>
+						<h3 class="text-2xl font-bold mb-3">FreeCAD-LLM Fork</h3>
+						<p class="text-gray-300 mb-4">Integrating LLMs directly into FreeCAD for natural language CAD command execution. This project bridges the gap between conversational AI and parametric 3D modeling, enabling users to generate and manipulate geometry through natural language prompts.</p>
 						<ul class="text-sm text-gray-400 space-y-1 list-disc list-inside">
-							<li>Implemented a custom Python command interface for LLM parsing</li>
-							<li>Reduced command execution time by automating repetitive drafting tasks</li>
+							<li>Implemented a custom Python command interface to translate LLM outputs into native FreeCAD API calls</li>
+							<li>Reduced drafting time by automating repetitive modeling tasks and parameter adjustments</li>
 						</ul>
 					</div>
 					<div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-gray-500 transition">
 						<h3 class="text-2xl font-bold mb-3">Ledgy</h3>
-						<p class="text-gray-300 mb-4">A lightweight, high-performance financial tracker built with Tauri and Rust.</p>
+						<p class="text-gray-300 mb-4">A lightweight, privacy-first personal financial tracker built with Tauri and Rust. Designed to replace cloud-dependent solutions by keeping sensitive financial records localized and secure.</p>
 						<ul class="text-sm text-gray-400 space-y-1 list-disc list-inside">
-							<li>Leveraged Rust/Tauri for a secure, cross-platform native experience</li>
-							<li>Designed a low-latency local data store for sensitive financial records</li>
+							<li>Engineered a highly optimized Rust backend for zero-latency data processing</li>
+							<li>Developed a fast, cross-platform native experience using Tauri and modern web technologies</li>
 						</ul>
 					</div>
 				</div>
+			</section>
+
+			<section id="contact" class="mb-16 text-center bg-gray-900 rounded-2xl p-10 border border-gray-800">
+				<h2 class="text-3xl font-semibold mb-4">Let's Work Together</h2>
+				<p class="text-lg text-gray-400 mb-8 max-w-xl mx-auto">
+					I'm currently a Software Engineer Intern at SmartSourcing, but I'm always open to discussing new projects, ideas, or opportunities in systems engineering and LLM integrations.
+				</p>
+				<a href="mailto:ninojamestan@email.com" class="inline-block bg-blue-600 hover:bg-blue-500 text-white font-bold py-3 px-8 rounded-lg transition-colors shadow-lg shadow-blue-900/20">
+					Get In Touch
+				</a>
 			</section>
 		</main>
 
